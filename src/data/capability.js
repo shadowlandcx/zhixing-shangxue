@@ -168,7 +168,7 @@ export const capabilityMap = {
       id: 'l1', name: '新人', years: '0–1年 · 自我贡献', desc: '习惯、思维、协作',
       dims: {
         K: [
-          { point: '思维与认知基础', books: ['rc30', 'rc32', 'surfaces-and-essences', 'power-of-language', 'pyramid-principle', 'thinking-in-systems', 'factfulness', 'model-thinker', 'superforecasting', 'structure-thinking'] }
+          { point: '思维与认知基础', books: ['rc30', 'rc32', 'surfaces-and-essences', 'power-of-language', 'factfulness'] }
         ],
         S: [
           { point: '习惯与自我管理', books: ['rc34', 'rc33', 'slight-edge'] }
@@ -185,6 +185,7 @@ export const capabilityMap = {
           { point: '影响力与策略思维', books: ['rc36', 'rc37', 'surfaces-and-essences'] }
         ],
         S: [
+          { point: '结构化思考与表达', books: ['pyramid-principle', 'structure-thinking', 'concise-expression'] },
           { point: '招聘与流程建设', books: ['rc46', 'rc41'] }
         ],
         A: [
@@ -196,7 +197,8 @@ export const capabilityMap = {
       id: 'l3', name: '专家', years: '3–5年 · 体系/高潜', desc: '经营、变革、增长',
       dims: {
         K: [
-          { point: '经营与增长逻辑', books: ['rc47', 'rc49', 'rc57'] }
+          { point: '经营与增长逻辑', books: ['rc47', 'rc49', 'rc57'] },
+          { point: '系统思考与判断校准', books: ['thinking-in-systems', 'model-thinker', 'superforecasting'] }
         ],
         S: [
           { point: '变革管理与组织力', books: ['rc43', 'rc48'] }
@@ -217,7 +219,7 @@ export const capabilityMap = {
           { point: '内在驱动力与团队激励', books: ['drive-motivation'] }
         ],
         A: [
-          { point: '经营系统思维', books: ['danaher-model', 'rc52', 'system-integration', 'thinking-in-systems', 'model-thinker'] }
+          { point: '经营系统思维', books: ['danaher-model', 'rc52', 'system-integration'] }
         ]
       }
     }

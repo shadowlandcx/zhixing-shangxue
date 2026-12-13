@@ -1,4 +1,4 @@
-// 主题导览 · 8 大业务主题（人工策展，覆盖全部 106 本）
+// 主题导览 · 9 大业务主题（人工策展，覆盖全书目）
 // 与赛道(track)不同：主题是跨赛道、按「业务问题」聚合的阅读入口。
 import { books } from './books'
 
@@ -28,7 +28,16 @@ export const themes = [
       'ai-for-sales', 'rc05', 'rc08', 'rc15', 'rc11', 'rc12', 'rc17', 'rc06',
       'ai-agents-sales-revenue', 'ai-agents-sales-revenue-en',
       'sales-brainwashing', 'customer-acquisition-sales',
-      'sales-operations-management'
+      'sales-operations-management',
+      'sales-team-leadership',
+      'sales-eq',
+      'sales-channel',
+      'value-selling-theory',
+      'value-selling-strategy',
+      'challenger-sale',
+      'always-be-qualifying',
+      'huawei-sales-method',
+      'trusted-advisor'
     ]
   },
   {
@@ -40,7 +49,25 @@ export const themes = [
     bookIds: [
       'tech-product-marketing', 'crossing-the-chasm', 'positioning', 'abm',
       'visual-hammer', '22-immutable-laws',
-      'rc23', 'rc24', 'rc25', 'rc26', 'rc27', 'rc28', 'smart-pricing'
+      'rc23', 'rc24', 'rc25', 'rc26', 'rc27', 'rc28', 'smart-pricing',
+      'marketing-war',
+      'simplicity',
+      'obvious',
+      'repositioning',
+      'different',
+      'ten-trout-tips',
+      'big-brand-big-problem',
+      'two-hour-brand',
+      'origin-brand',
+      'internet-rules',
+      'advertising-decline',
+      'sales-marketing-unity',
+      'future-marketing',
+      'marketing-5-0-capabilities',
+      'account-based-marketing',
+      'account-based-growth',
+      'mastering-abm',
+      'huawei-scale-marketing'
     ]
   },
   {
@@ -51,7 +78,8 @@ export const themes = [
     desc: '搞定人与对话的能力合集：优势谈判与原则谈判、关键对话、影响力、策略思维、同理心与学会提问。',
     bookIds: [
       'power-negotiation', 'principled-negotiation', 'crucial-conversations',
-      'rc36', 'rc37', 'rc38', 'rc32', 'rc39'
+      'rc36', 'rc37', 'rc38', 'rc32', 'rc39',
+      'master-negotiation'
     ]
   },
   {
@@ -63,7 +91,16 @@ export const themes = [
     bookIds: [
       'coaching-for-performance', 'leadership-pipeline', 'high-output-management',
       'danaher-model', 'principles', 'rc44', 'rc53', 'rc56', 'rc40', 'rc41',
-      'rc46', 'rc43', 'rc45', 'ji-kong'
+      'rc46', 'rc43', 'rc45', 'ji-kong',
+      '52-sales-management-tips',
+      'advantage',
+      'multipliers',
+      'team-dysfunctions',
+      'first-break-all-rules',
+      'now-discover-your-strengths',
+      'drive-motivation',
+      'qualified-sales-leader',
+      'five-star-sales-management'
     ]
   },
   {
@@ -75,7 +112,19 @@ export const themes = [
     bookIds: [
       'competitive-strategy', 'blue-ocean-strategy', 'innovators-dilemma',
       'rc47', 'rc49', 'rc50', 'rc52', 'rc55', 'rc42', 'rc48', 'rc54', 'escape-velocity',
-      'scene-intelligence'
+      'scene-intelligence',
+      'rc57',
+      'insanely-simple',
+      'what-is-strategy',
+      'focus',
+      'boardroom-war',
+      'category-strategy',
+      'category-innovation',
+      'key-innovation',
+      'the-book-of-elon',
+      'system-integration',
+      'symbiotic-strategy',
+      'zhineng-zengming'
     ]
   },
   {
@@ -87,7 +136,11 @@ export const themes = [
     bookIds: [
       'tip', 'tip-cn08', 'tip-cn24', 'cognitive-awakening', 'rc30', 'rc51',
       'rc33', 'rc34', 'rc35', 'rc29', 'rc31',
-      'cognitive-drive', 'smart-thinking', 'tomorrowmind', 'success-mindsets', 'deep-thinking'
+      'cognitive-drive', 'smart-thinking', 'tomorrowmind', 'success-mindsets', 'deep-thinking',
+      'mindset-dweck',
+      'life-positioning',
+      'slight-edge',
+      'power-of-language'
     ]
   },
   {
@@ -99,7 +152,21 @@ export const themes = [
     bookIds: [
       'chip-history', 'zero-trust', 'industry-research', 'salesforce-legend',
       'cloud-primer', 'singularity-nearer', 'ai-for-sales',
-      'shuzhi-enterprise', 'deep-calculating-network', 'calculating-rise'
+      'shuzhi-enterprise', 'deep-calculating-network', 'calculating-rise',
+      'wisdom-future'
+    ]
+  },
+  {
+    id: 'structure',
+    title: '结构化思维 · 判断与表达',
+    icon: '🧱',
+    tagline: '写得清 · 审得准 · 看得透 · 判得稳',
+    desc: '这个主题不按学科分，按「你遇到了什么问题」分。四个入口：写东西没重点（金字塔原理 → 结构思考力 → 概括力）、容易被观点带走（学会提问 → 事实 → 表象与本质）、问题反复出现（系统之美 → 深度思维）、信息不全还要决定（思考快与慢 → 超预测 → 模型思维 → 更聪明的人 → 问对问题）。每道入口内部有顺序，不要跳；四道之间没有先后，从你最痛的那一道进。对应的阅读路径见「结构化思维 · 四道入口」。',
+    bookIds: [
+      'pyramid-principle', 'structure-thinking', 'concise-expression',
+      'rc32', 'factfulness', 'surfaces-and-essences',
+      'thinking-in-systems', 'deep-thinking',
+      'rc30', 'superforecasting', 'model-thinker', 'smart-thinking', 'ask-right-questions'
     ]
   }
 ]
