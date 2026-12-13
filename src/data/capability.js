@@ -64,7 +64,7 @@ export const capabilityMap = {
           { point: 'CRM 与客户经营战略', books: ['rc09'] }
         ],
         S: [
-          { point: '管理驱动与指标设计', books: ['rc12', 'rc21', 'thinking-in-systems'] },
+          { point: '管理驱动与指标设计', books: ['rc12', 'rc21', 'thinking-in-systems', 'model-thinker'] },
           { point: '销售组织数字化转型', books: ['rc05'] },
           { point: '谈判与对话掌控', books: ['master-negotiation'] },
           { point: 'MEDDPICC 资格确认（Always Be Qualifying）', books: ['always-be-qualifying'] }
@@ -118,7 +118,7 @@ export const capabilityMap = {
           { point: '产品营销与 GTM 落地', books: ['tech-product-marketing'] }
         ],
         A: [
-          { point: '数据驱动与数智化意识', books: ['rc23'] }
+          { point: '数据驱动与数智化意识', books: ['rc23', 'factfulness'] }
         ]
       }
     },
@@ -168,7 +168,7 @@ export const capabilityMap = {
       id: 'l1', name: '新人', years: '0–1年 · 自我贡献', desc: '习惯、思维、协作',
       dims: {
         K: [
-          { point: '思维与认知基础', books: ['rc30', 'rc32', 'surfaces-and-essences', 'power-of-language', 'pyramid-principle', 'thinking-in-systems'] }
+          { point: '思维与认知基础', books: ['rc30', 'rc32', 'surfaces-and-essences', 'power-of-language', 'pyramid-principle', 'thinking-in-systems', 'factfulness', 'model-thinker'] }
         ],
         S: [
           { point: '习惯与自我管理', books: ['rc34', 'rc33', 'slight-edge'] }
@@ -217,7 +217,7 @@ export const capabilityMap = {
           { point: '内在驱动力与团队激励', books: ['drive-motivation'] }
         ],
         A: [
-          { point: '经营系统思维', books: ['danaher-model', 'rc52', 'system-integration', 'thinking-in-systems'] }
+          { point: '经营系统思维', books: ['danaher-model', 'rc52', 'system-integration', 'thinking-in-systems', 'model-thinker'] }
         ]
       }
     }
