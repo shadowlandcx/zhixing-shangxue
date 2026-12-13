@@ -49,7 +49,7 @@ export const capabilityMap = {
         S: [
           { point: '价值竞争与方案销售', books: ['rc07'] },
           { point: '数字化销售赋能', books: ['rc14', 'rc05'] },
-          { point: '结构化表达与向上汇报', books: ['concise-expression', 'power-of-language', 'pyramid-principle'] }
+          { point: '结构化表达与向上汇报', books: ['concise-expression', 'power-of-language', 'pyramid-principle', 'structure-thinking'] }
         ],
         A: [
           { point: '客户成功导向', books: ['rc22', 'rc19'] }
@@ -64,7 +64,7 @@ export const capabilityMap = {
           { point: 'CRM 与客户经营战略', books: ['rc09'] }
         ],
         S: [
-          { point: '管理驱动与指标设计', books: ['rc12', 'rc21', 'thinking-in-systems', 'model-thinker'] },
+          { point: '管理驱动与指标设计', books: ['rc12', 'rc21', 'thinking-in-systems', 'model-thinker', 'superforecasting'] },
           { point: '销售组织数字化转型', books: ['rc05'] },
           { point: '谈判与对话掌控', books: ['master-negotiation'] },
           { point: 'MEDDPICC 资格确认（Always Be Qualifying）', books: ['always-be-qualifying'] }
@@ -168,7 +168,7 @@ export const capabilityMap = {
       id: 'l1', name: '新人', years: '0–1年 · 自我贡献', desc: '习惯、思维、协作',
       dims: {
         K: [
-          { point: '思维与认知基础', books: ['rc30', 'rc32', 'surfaces-and-essences', 'power-of-language', 'pyramid-principle', 'thinking-in-systems', 'factfulness', 'model-thinker'] }
+          { point: '思维与认知基础', books: ['rc30', 'rc32', 'surfaces-and-essences', 'power-of-language', 'pyramid-principle', 'thinking-in-systems', 'factfulness', 'model-thinker', 'superforecasting', 'structure-thinking'] }
         ],
         S: [
           { point: '习惯与自我管理', books: ['rc34', 'rc33', 'slight-edge'] }

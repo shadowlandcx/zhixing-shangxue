@@ -139,6 +139,8 @@ import { pyramidPrincipleTools } from './pyramid-principle'
 import { thinkingInSystemsTools } from './thinking-in-systems'
 import { factfulnessTools } from './factfulness'
 import { modelThinkerTools } from './model-thinker'
+import { superforecastingTools } from './superforecasting'
+import { structureThinkingTools } from './structure-thinking'
 
 // 被「完整工具包」取代的旧单工具，合并时去重，避免重复展示。
 // 注意 architect-map 属于 chip-history，不在移除之列。
@@ -328,6 +330,8 @@ export const allTools = [
   ...thinkingInSystemsTools,
   ...factfulnessTools,
   ...modelThinkerTools,
+  ...superforecastingTools,
+  ...structureThinkingTools,
   ...alwaysBeQualifyingTools,
   ...qualifiedSalesLeaderTools,
   ...accountBasedMarketingTools,
