@@ -9,6 +9,7 @@ import ToolboxView from '../views/ToolboxView.vue'
 import CapabilityView from '../views/CapabilityView.vue'
 import ThemeView from '../views/ThemeView.vue'
 import ReadingPathView from '../views/ReadingPathView.vue'
+import StructureEntryView from '../views/StructureEntryView.vue'
 import VerticalTogView from '../views/VerticalTogView.vue'
 import SearchView from '../views/SearchView.vue'
 import About from '../views/About.vue'
@@ -26,6 +27,7 @@ const routes = [
   { path: '/themes/:id', name: 'theme', component: ThemeView, props: true },
   { path: '/paths', name: 'paths', component: ReadingPathView },
   { path: '/paths/:id', name: 'path', component: ReadingPathView, props: true },
+  { path: '/structure', name: 'structure', component: StructureEntryView },
   { path: '/tog', name: 'tog', component: VerticalTogView },
   { path: '/about', name: 'about', component: About },
   { path: '/login', name: 'login', component: LoginView },

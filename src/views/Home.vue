@@ -169,15 +169,15 @@ try {
     </router-link>
   </section>
 
-  <!-- 三大新入口引导卡 -->
+  <!-- 四大新入口引导卡 -->
   <section class="container-px mt-6 relative z-10">
-    <div class="grid gap-4 sm:grid-cols-3">
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       <router-link to="/themes" class="flex items-center gap-4 rounded-xl border border-line bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-gold hover:shadow-lg">
         <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-2xl">🧭</span>
         <div>
           <p class="text-xs font-semibold uppercase tracking-widest text-gold-dark">主题导览</p>
           <h3 class="mt-0.5 text-lg font-bold text-brand">按业务问题找书</h3>
-          <p class="mt-1 text-sm text-muted">8 大主题，跨分类聚合 · 探索 →</p>
+          <p class="mt-1 text-sm text-muted">{{ themes.length }} 大主题，跨分类聚合 · 探索 →</p>
         </div>
       </router-link>
       <router-link to="/paths" class="flex items-center gap-4 rounded-xl border border-line bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-gold hover:shadow-lg">
@@ -185,7 +185,15 @@ try {
         <div>
           <p class="text-xs font-semibold uppercase tracking-widest text-gold-dark">阅读路径</p>
           <h3 class="mt-0.5 text-lg font-bold text-brand">该先读哪本？</h3>
-          <p class="mt-1 text-sm text-muted">6 条精读进阶链 · 探索 →</p>
+          <p class="mt-1 text-sm text-muted">{{ readingPaths.length }} 条精读进阶链 · 探索 →</p>
+        </div>
+      </router-link>
+      <router-link to="/structure" class="flex items-center gap-4 rounded-xl border border-line bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-gold hover:shadow-lg">
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-2xl">🧱</span>
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-gold-dark">结构化思维</p>
+          <h3 class="mt-0.5 text-lg font-bold text-brand">你卡住的是哪一类？</h3>
+          <p class="mt-1 text-sm text-muted">四道入口 · 一分钟选书 →</p>
         </div>
       </router-link>
       <router-link to="/tog" class="flex items-center gap-4 rounded-xl border border-line bg-white p-5 shadow-card transition hover:-translate-y-0.5 hover:border-gold hover:shadow-lg">

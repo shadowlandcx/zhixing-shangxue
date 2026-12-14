@@ -33,6 +33,14 @@ function book(id) {
           </div>
         </div>
         <p class="mt-4 max-w-2xl leading-relaxed text-white/70">{{ path.desc }}</p>
+        <!-- structure-track 另有「四道入口」极简落地页：13 步太长，给一条一分钟能看完的路 -->
+        <router-link
+          v-if="path.id === 'structure-track'"
+          to="/structure"
+          class="mt-6 inline-flex items-center gap-2 rounded-full border border-white/30 px-4 py-2 text-sm font-medium text-white/90 transition hover:border-gold hover:text-gold"
+        >
+          🧱 只看四道入口速览 · 一分钟决定读哪本 →
+        </router-link>
       </div>
     </section>
 
@@ -71,7 +79,7 @@ function book(id) {
         <p class="eyebrow text-gold-light">阅读路径 · Reading Path</p>
         <h1 class="mt-2 text-3xl font-bold sm:text-4xl">该先读哪本？按顺序来</h1>
         <p class="mt-4 max-w-2xl leading-relaxed text-white/70">
-          不是书架里随便翻，而是按业务目标编排的精读顺序：政企打单、销售进阶、营销负责人、管理者、组织学习、战略思维。每条路径都标了「下一步读什么、为什么」。
+          不是书架里随便翻，而是按业务目标编排的精读顺序，共 {{ readingPaths.length }} 条：政企打单、销售进阶、营销负责人、管理者、组织学习、战略思维、大客户经营、技术认知、心智影响力、结构化思维。每条路径都标了「下一步读什么、为什么」。
         </p>
       </div>
     </section>

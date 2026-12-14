@@ -2,6 +2,7 @@
 import { ref, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { trackList } from '../data/tracks'
+import { books } from '../data/books'
 import { useUser } from '../store/useUser'
 
 const open = ref(false)
@@ -31,6 +32,7 @@ const moreLinks = [
   { to: '/capability', icon: '🗺️', label: '能力地图', desc: '按职级看该补哪些能力' },
   { to: '/themes', icon: '📚', label: '主题导览', desc: '按业务问题跨书聚合' },
   { to: '/paths', icon: '🛤️', label: '阅读路径', desc: '按顺序读，读完能上手' },
+  { to: '/structure', icon: '🧱', label: '结构化思维', desc: '四个毛病，四道入口' },
   { to: '/tog', icon: '🏛️', label: '政企 ToG', desc: '政府采购 · 信创 · 招投标' },
   { to: '/about', icon: '💡', label: '关于知行商学', desc: '站点定位与使用方法' }
 ]
@@ -79,7 +81,7 @@ const moreLinks = [
                 </router-link>
               </div>
               <router-link to="/books" class="mt-2 block rounded-lg bg-paper px-3 py-2 text-center text-xs font-medium text-brand transition hover:bg-line/40">
-                查看全部 91 本 →
+                查看全部 {{ books.length }} 本 →
               </router-link>
             </div>
           </div>
